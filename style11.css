@@ -1,0 +1,16 @@
+h1 {
+    background-color: yellow;
+    padding: 5px;
+    color: #ffffff;
+}
+
+.class {
+    background-color: green;
+    padding: 5px;
+    color: #ffffff;
+}
+
+p {
+    background-color: blue;
+    padding: 10px;
+}

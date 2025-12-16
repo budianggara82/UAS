@@ -1,0 +1,90 @@
+/* External CSS File */
+
+/* 1 */ body {
+    line-height: 1.6;
+}
+
+/* 2 */ p {
+    color: #333;
+    text-align: justify;
+}
+
+/* 3 */ a {
+    transition: 0.3s;
+}
+
+/* 4 */ a:hover {
+    color: #2ecc71;
+}
+
+/* 5 */ ul {
+    list-style-type: square;
+}
+
+/* 6 */ li {
+    margin-bottom: 5px;
+}
+
+/* 7 */ h1, h2, h3 {
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+/* 8 */ .container {
+    border: 1px solid #ddd;
+}
+
+/* 9 */ header p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+/* 10 */ footer {
+    letter-spacing: 1px;
+}
+
+/* 11 */ img {
+    max-width: 150px;
+    border-radius: 50%;
+}
+
+/* 12 */ nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* 13 */ html {
+    scroll-behavior: smooth;
+}
+
+/* 14 */ .container h2 {
+    text-transform: uppercase;
+}
+
+/* 15 */ .container p {
+    font-size: 16px;
+}
+
+/* 16 */ ::selection {
+    background-color: #2ecc71;
+    color: white;
+}
+
+/* 17 */ footer:hover {
+    background-color: #2c3e50;
+}
+
+/* 18 */ h1 {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+/* 19 */ nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+/* 20 */ .container:hover {
+    transform: scale(1.01);
+    transition: 0.3s;
+}
